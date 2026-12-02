@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "snapshot_date": "2026-12-02",
+  "repository": "YoonJeongGo/youtube",
+  "scope": [
+    "쇼츠 생성 방 1",
+    "쇼츠 생성 방 2"
+  ],
+  "release": "https://github.com/YoonJeongGo/youtube/releases/tag/shorts-rooms-1-2-archive-2026-12-02",
+  "previous_catalog": "../catalog.json",
+  "verification": "공개 GitHub Releases의 각 ZIP 크기와 SHA-256 확인. 각 ZIP의 archive_manifest.json에 원본 경로 구조와 해시 기록. 개인 PC 경로를 가린 텍스트는 원본과 공개본 해시가 다름.",
+  "archive_count": 14,
+  "archives": [
+    {
+      "name": "bruce-lee-choi-20261202.zip",
+      "title": "이소룡 vs 최배달 - 발차기를 기다린 남자",
+      "room": "2",
+      "bytes": 9698613,
+      "sha256": "f616b01cc38ff138a74ce79586acfaaf4bced0bf93d0f049f604503ff20f889a",
+      "download_url": "https://github.com/YoonJeongGo/youtube/releases/download/shorts-rooms-1-2-archive-2026-12-02/bruce-lee-choi-20261202.zip",
+      "kind": "delivery_and_revisions"
+    },
+    {
+      "name": "cerberus-phoenix-snapshot-20261202.zip",
+      "title": "케르베로스 vs 불사조",
+      "room": "1",
+      "bytes": 87415319,
+      "sha256": "23a73ebbe44b0caeec61222d1dd241eaf449bc520187a320f65757e3f64c8cf6",
+      "download_url": "https://github.com/YoonJeongGo/youtube/releases/download/shorts-rooms-1-2-archive-2026-12-02/cerberus-phoenix-snapshot-20261202.zip",
+      "kind": "work_in_progress_snapshot"
+    },
+    {
+      "name": "goblin-troll-20261202.zip",
+      "title": "도깨비 vs 트롤 - 한 판만 하자더니 끝이 없다",
+      "room": "1",
+      "bytes": 1618,
+      "sha256": "85bb75c380b10b63e612735313fa45a2b37a3dd7a1e770cb67479c2cf2a9ccb7",
+      "download_url": "https://github.com/YoonJeongGo/youtube/releases/download/shorts-rooms-1-2-archive-2026-12-02/goblin-troll-20261202.zip",
+      "kind": "delivery_and_revisions"
+    },
+    {
+      "name": "gumiho-yuki-20261202.zip",
+      "title": "구미호 vs 설녀 - 손을 잡는 순간",
+      "room": "1",
+      "bytes": 11754839,
+      "sha256": "635937cab8a7391e6607090186847126e69da7eea5871f365c0573b90e6183b5",
+      "download_url": "https://github.com/YoonJeongGo/youtube/releases/download/shorts-rooms-1-2-archive-2026-12-02/gumiho-yuki-20261202.zip",
+      "kind": "delivery_and_revisions"
+    },
+    {
+      "name": "hydra-orochi-revision-20261202.zip",
+      "title": "히드라 vs 오로치 수정 이력",
+      "room": "2",
+      "bytes": 44739,
+      "sha256": "6935180af1e508b702c8b30724d2063e62998f340a4efd68ad11b73b34a82748",
+      "download_url": "https://github.com/YoonJeongGo/youtube/releases/download/shorts-rooms-1-2-archive-2026-12-02/hydra-orochi-revision-20261202.zip",
+      "kind": "delivery_and_revisions"
+    },
+    {
+      "name": "hydra-orochi-20261202.zip",
+      "title": "히드라 vs 오로치 - 물어뜯을수록 늘어나는 머리",
+      "room": "2",
+      "bytes": 69629,
+      "sha256": "f58e5be40f8a7e32958044ffe46640eeb2035c2c3d0231706cc31939f7fcef43",
+      "download_url": "https://github.com/YoonJeongGo/youtube/releases/download/shorts-rooms-1-2-archive-2026-12-02/hydra-orochi-20261202.zip",
+      "kind": "delivery_and_revisions"
+    },
+    {
+      "name": "minotaur-werewolf-20261202.zip",
+      "title": "미노타우로스 vs 늑대인간 - 미궁의 사냥감은 누구일까",
+      "room": "2",
+      "bytes": 151400,
+      "sha256": "3a607aeea6cddaa828d18fbeb3c8d24231a9b1531a0927db24516e8a0ad64ea1",
+      "download_url": "https://github.com/YoonJeongGo/youtube/releases/download/shorts-rooms-1-2-archive-2026-12-02/minotaur-werewolf-20261202.zip",
+      "kind": "delivery_and_revisions"
+    },
+    {
+      "name": "mummy-jiangshi-original-20261202.zip",
+      "title": "미라 셋 vs 강시 - 기둥에 내다꽂혀도 다시 덮친다",
+      "room": "2",
+      "bytes": 3758644,
+      "sha256": "015cc44ded1d6b1d8cc19eace20f5338caf63deb2e9b6dcd4eebfa277c1e59dd",
+      "download_url": "https://github.com/YoonJeongGo/youtube/releases/download/shorts-rooms-1-2-archive-2026-12-02/mummy-jiangshi-original-20261202.zip",
+      "kind": "delivery_and_revisions"
+    },
+    {
+      "name": "mummy-jiangshi-revised-20261202.zip",
+      "title": "미라 vs 강시 - 기둥에 내다꽂혀도 다시 덮친다",
+      "room": "2",
+      "bytes": 53427,
+      "sha256": "c72aabee3b1ef4a2fa521aeb8fe7ff4b644f74f75e47179c13992ddd20e348ee",
+      "download_url": "https://github.com/YoonJeongGo/youtube/releases/download/shorts-rooms-1-2-archive-2026-12-02/mummy-jiangshi-revised-20261202.zip",
+      "kind": "delivery_and_revisions"
+    },
+    {
+      "name": "pinocchio-wolf-snapshot-20261202.zip",
+      "title": "피노키오 vs 빨간 모자 속 늑대",
+      "room": "2",
+      "bytes": 70550155,
+      "sha256": "163f618dcbd68f791c23507747b4f16c3c7acc8e65356722151f2a9383262483",
+      "download_url": "https://github.com/YoonJeongGo/youtube/releases/download/shorts-rooms-1-2-archive-2026-12-02/pinocchio-wolf-snapshot-20261202.zip",
+      "kind": "work_in_progress_snapshot"
+    },
+    {
+      "name": "room-1-image-originals-20261202.zip",
+      "title": "쇼츠 생성 방 1 이미지 원본",
+      "room": "1",
+      "bytes": 191659537,
+      "sha256": "4fead5343cd42589380239b7a544bff85a14e61c388c6469b0c0ae2107e7f272",
+      "download_url": "https://github.com/YoonJeongGo/youtube/releases/download/shorts-rooms-1-2-archive-2026-12-02/room-1-image-originals-20261202.zip",
+      "kind": "image_source"
+    },
+    {
+      "name": "room-2-image-originals-20261202.zip",
+      "title": "쇼츠 생성 방 2 이미지 원본",
+      "room": "2",
+      "bytes": 438144500,
+      "sha256": "b154ca2c8cf9010f7d4c8146e40ecec8a02a79004d83be913ed13beec0b14799",
+      "download_url": "https://github.com/YoonJeongGo/youtube/releases/download/shorts-rooms-1-2-archive-2026-12-02/room-2-image-originals-20261202.zip",
+      "kind": "image_source"
+    },
+    {
+      "name": "thor-zeus-remake-20261202.zip",
+      "title": "토르 vs 제우스 - 망치와 방패",
+      "room": "2",
+      "bytes": 114292374,
+      "sha256": "92ae55134e62315d8b3d1106fb4c28bb3b0770451a1e46aea818a54354e52593",
+      "download_url": "https://github.com/YoonJeongGo/youtube/releases/download/shorts-rooms-1-2-archive-2026-12-02/thor-zeus-remake-20261202.zip",
+      "kind": "delivery_and_revisions"
+    },
+    {
+      "name": "zhang-fei-benkei-20261202.zip",
+      "title": "장비 vs 벤케이 - 다리 위의 고함",
+      "room": "2",
+      "bytes": 126303057,
+      "sha256": "5d6ac9521a0f9bd9d0acf62e297127f14e95644552b3e7922906ddc873efae3f",
+      "download_url": "https://github.com/YoonJeongGo/youtube/releases/download/shorts-rooms-1-2-archive-2026-12-02/zhang-fei-benkei-20261202.zip",
+      "kind": "delivery_and_revisions"
+    }
+  ],
+  "existing_repeat_match_assets": [
+    "https://github.com/YoonJeongGo/youtube/releases/download/shared-archive-2026-11-24/shared-project-history-20261124-part001.zip",
+    "https://github.com/YoonJeongGo/youtube/releases/download/shared-archive-2026-11-24/shared-project-history-20261124-part003.zip",
+    "https://github.com/YoonJeongGo/youtube/releases/download/shorts-archive-2026-11-24/shorts-006-delivery-20261124-part001.zip",
+    "https://github.com/YoonJeongGo/youtube/releases/download/shorts-archive-2026-11-24/shorts-014-delivery-20261124-part001.zip",
+    "https://github.com/YoonJeongGo/youtube/releases/download/shorts-archive-2026-11-24/shorts-014-editing-20261124-part001.zip",
+    "https://github.com/YoonJeongGo/youtube/releases/download/shorts-archive-2026-11-24/shorts-015-delivery-20261124-part001.zip",
+    "https://github.com/YoonJeongGo/youtube/releases/download/shorts-archive-2026-11-24/shorts-016-delivery-20261124-part001.zip",
+    "https://github.com/YoonJeongGo/youtube/releases/download/shorts-archive-2026-11-24/shorts-016-editing-20261124-part001.zip",
+    "https://github.com/YoonJeongGo/youtube/releases/download/shorts-archive-2026-11-24/shorts-017-delivery-20261124-part001.zip",
+    "https://github.com/YoonJeongGo/youtube/releases/download/shorts-archive-2026-11-24/shorts-017-editing-20261124-part001.zip",
+    "https://github.com/YoonJeongGo/youtube/releases/download/shorts-archive-2026-11-24/shorts-018-delivery-20261124-part001.zip"
+  ]
+}
